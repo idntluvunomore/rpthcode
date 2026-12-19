@@ -15,6 +15,7 @@
   src: url('https://idntluvunomore.github.io/rpthcode/jjlecture.ttf') format('truetype');
   font-weight: normal;
   font-style: normal;
+  font-feature-settings: 'liga' 0;
 }
 .jjlet {
   --jjlet-w: 180px;
